@@ -173,15 +173,31 @@
 <div class="wrap">
 
   <header>
-    <!-- Ícone do app: duas cartas com "?" -->
+    <!-- Ícone do app (versão 1.1.0): carta virada com estrela + carta com ursinho, fundo roxo -->
     <svg width="74" height="74" viewBox="0 0 512 512" role="img" aria-label="Inveni">
-      <g transform="rotate(-13 256 256)">
-        <rect x="92" y="156" width="178" height="226" rx="28" fill="#1E88E5" stroke="#1565C0" stroke-width="8"/>
-        <text x="181" y="305" font-family="Nunito, Arial, sans-serif" font-size="146" font-weight="800" fill="#fff" text-anchor="middle">?</text>
+      <defs>
+        <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#8B68D6"/><stop offset="1" stop-color="#6242AA"/>
+        </linearGradient>
+        <linearGradient id="verso" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#5AAAFF"/><stop offset="1" stop-color="#286EE6"/>
+        </linearGradient>
+      </defs>
+      <rect width="512" height="512" rx="112" fill="url(#fundo)"/>
+      <g transform="rotate(-15 180 262)">
+        <rect x="100" y="150" width="160" height="224" rx="26" fill="url(#verso)"/>
+        <rect x="116" y="166" width="128" height="192" rx="18" fill="none" stroke="#BFE0FF" stroke-width="7"/>
+        <polygon points="180,212 192,248 230,248 199,270 211,306 180,284 149,306 161,270 130,248 168,248" fill="#FFD34E"/>
       </g>
-      <g transform="rotate(13 256 256)">
-        <rect x="242" y="156" width="178" height="226" rx="28" fill="#F57C00" stroke="#E65100" stroke-width="8"/>
-        <text x="331" y="305" font-family="Nunito, Arial, sans-serif" font-size="146" font-weight="800" fill="#fff" text-anchor="middle">?</text>
+      <g transform="rotate(10 334 268)">
+        <rect x="254" y="156" width="160" height="224" rx="26" fill="#FFF8E7" stroke="#FFC845" stroke-width="10"/>
+        <circle cx="296" cy="232" r="20" fill="#B5754A"/><circle cx="372" cy="232" r="20" fill="#B5754A"/>
+        <circle cx="296" cy="232" r="10" fill="#F2C9A0"/><circle cx="372" cy="232" r="10" fill="#F2C9A0"/>
+        <circle cx="334" cy="270" r="52" fill="#C27F50"/>
+        <ellipse cx="334" cy="290" rx="24" ry="18" fill="#F2D3B0"/>
+        <circle cx="316" cy="260" r="6" fill="#3A2416"/><circle cx="352" cy="260" r="6" fill="#3A2416"/>
+        <ellipse cx="334" cy="282" rx="8" ry="6" fill="#3A2416"/>
+        <circle cx="304" cy="282" r="7" fill="#F49A9A" opacity=".8"/><circle cx="364" cy="282" r="7" fill="#F49A9A" opacity=".8"/>
       </g>
     </svg>
     <p class="marca">Inveni</p>
@@ -196,7 +212,7 @@
   <!-- ============ ENGLISH ============ -->
   <main id="doc-en" lang="en">
     <h1 class="titulo-doc">Privacy Policy</h1>
-    <p class="data">Last updated: November 23, 2026</p>
+    <p class="data">Last updated: December 17, 2026</p>
 
     <div class="resumo">
       <p>Inveni does not collect, store, or share any personal data.</p>
@@ -238,14 +254,15 @@
 
     <h2><span class="num">4.</span>Settings saved on your device</h2>
     <p>To remember how you like to play, the app saves a few settings: language, light or dark
-    mode, color palette, card back design, sound on or off, timer shown or hidden, and the last
-    card theme, difficulty, and game mode you chose. They contain no personal information.</p>
-    <p>Only the <strong>game settings</strong> (sound, timer, card theme, difficulty, and game
-    mode) may be included in Android's <strong>automatic backup to your Google account</strong>,
-    so they come back if you reinstall the app or switch phones. That backup is run by Google
-    under your account; we cannot see or access it. You can turn it off in your phone's
-    settings. Language and appearance (light or dark mode, colors, card back) belong to each
-    device and are not backed up.</p>
+    mode, color palette, card back design, sound on or off, timer shown or hidden, the
+    two-player rule (up to 2 pairs per turn, on or off), and the last card theme, difficulty,
+    and game mode you chose. They contain no personal information.</p>
+    <p>Only the <strong>game settings</strong> (sound, timer, the two-player rule, card theme,
+    difficulty, and game mode) may be included in Android's <strong>automatic backup to your
+    Google account</strong>, so they come back if you reinstall the app or switch phones. That
+    backup is run by Google under your account; we cannot see or access it. You can turn it off
+    in your phone's settings. Language and appearance (light or dark mode, colors, card back)
+    belong to each device and are not backed up.</p>
 
     <h2><span class="num">5.</span>In-app purchase</h2>
     <p>The app offers an optional one-time purchase ("Support") processed entirely by
@@ -300,7 +317,7 @@
   <!-- ============ PORTUGUÊS ============ -->
   <main id="doc-pt" lang="pt-BR" hidden>
     <h1 class="titulo-doc">Política de Privacidade</h1>
-    <p class="data">Última atualização: 23 de novembro de 2026</p>
+    <p class="data">Última atualização: 17 de dezembro de 2026</p>
 
     <div class="resumo">
       <p>O Inveni não coleta, armazena nem compartilha nenhum dado pessoal.</p>
@@ -344,14 +361,15 @@
     <h2><span class="num">4.</span>Preferências salvas no aparelho</h2>
     <p>Para lembrar como você gosta de jogar, o app guarda algumas preferências: idioma, modo
     claro ou escuro, paleta de cores, verso das cartas, som ligado ou desligado, cronômetro
-    visível ou escondido, e o último tema de cartas, dificuldade e modo de jogo escolhidos.
-    Elas não contêm nenhuma informação pessoal.</p>
-    <p>Só as <strong>preferências do jogo</strong> (som, cronômetro, tema das cartas,
-    dificuldade e modo de jogo) podem entrar no <strong>backup automático do Android para a
-    conta Google</strong>, para que voltem se você reinstalar o app ou trocar de celular. Esse
-    backup é feito pelo Google na sua conta; nós não temos como vê-lo nem acessá-lo. Você pode
-    desligá-lo nas configurações do celular. Idioma e aparência (modo claro ou escuro, cores,
-    verso das cartas) são de cada aparelho e não entram no backup.</p>
+    visível ou escondido, a regra de 2 jogadores (até 2 pares por vez, ligada ou desligada) e o
+    último tema de cartas, dificuldade e modo de jogo escolhidos. Elas não contêm nenhuma
+    informação pessoal.</p>
+    <p>Só as <strong>preferências do jogo</strong> (som, cronômetro, regra de 2 jogadores, tema
+    das cartas, dificuldade e modo de jogo) podem entrar no <strong>backup automático do
+    Android para a conta Google</strong>, para que voltem se você reinstalar o app ou trocar de
+    celular. Esse backup é feito pelo Google na sua conta; nós não temos como vê-lo nem
+    acessá-lo. Você pode desligá-lo nas configurações do celular. Idioma e aparência (modo
+    claro ou escuro, cores, verso das cartas) são de cada aparelho e não entram no backup.</p>
 
     <h2><span class="num">5.</span>Compra no app</h2>
     <p>O app oferece uma compra única opcional ("Apoiar") processada inteiramente pelo
